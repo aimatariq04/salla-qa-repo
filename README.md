@@ -3,4 +3,4 @@ Demo for Salla QA Position
 
 # Subheader
 
-Watch tutorialhk
+Watch tutorial and open index.html in your browser
